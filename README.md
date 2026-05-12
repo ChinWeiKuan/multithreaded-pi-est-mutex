@@ -1,4 +1,4 @@
-# multithreaded Pi estimation
+# multithreaded Pi estimation with Mutex
 ## 1. Team Members and Responsibility
 As this is an individual assignment, all tasks were performed by a single member:
 * **Kuan, Chin-Wei (官京緯)**: 隨班附讀 (ID: 114054811)
